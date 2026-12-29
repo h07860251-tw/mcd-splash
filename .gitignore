@@ -1,0 +1,7 @@
+# 內部規劃草案，不隨遊戲原始碼發布
+分支規劃.md
+
+# 系統檔
+.DS_Store
+Thumbs.db
+__pycache__/

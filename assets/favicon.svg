@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="麥當當激戰">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#D7261E" stroke="#2B1A12" stroke-width="4"/>
+  <circle cx="47" cy="15" r="12" fill="#FFC72C" opacity=".9"/>
+  <g transform="rotate(-14 32 34)">
+    <path d="M35 17 41 6" stroke="#FFF6E2" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M19 25h26l-4.2 22.5a5 5 0 0 1-4.9 4H27.1a5 5 0 0 1-4.9-4z" fill="#FFF6E2" stroke="#2B1A12" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="16.5" y="18.5" width="31" height="7.5" rx="3.75" fill="#FFC72C" stroke="#2B1A12" stroke-width="3"/>
+    <path d="M22.5 34h19" stroke="#D7261E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <circle cx="13" cy="52" r="2.6" fill="#FFC72C"/>
+  <circle cx="50" cy="50" r="2" fill="#FFF6E2"/>
+</svg>
